@@ -1,12 +1,22 @@
 {
   "name": "mcu-workbench-architecture",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "main": "index.js",
   "scripts": {
-    "prepare-links": "node scripts/prepare-skill-links.js",
+    "test": "jest --runInBand",
     "validate": "node scripts/validate.js",
-    "validate-manifests": "node scripts/validate-manifests.js",
-    "sync-skills": "node scripts/sync-skills.js"
-  }
+    "validate:manifests": "node scripts/validate-manifests.js",
+    "validate:links": "node scripts/validate-links.js"
+  },
+  "description": "THEM Architecture plugin: embedded software architecture Skills.",
+  "author": "TNSH",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shuai-yemao/them-architecture.git"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "license": "MIT"
 }

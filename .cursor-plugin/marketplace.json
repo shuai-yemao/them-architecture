@@ -1,0 +1,23 @@
+{
+  "name": "them-architecture",
+  "owner": {
+    "name": "TNSH"
+  },
+  "metadata": {
+    "description": "THEM Architecture — embedded software architecture Skills."
+  },
+  "plugins": [
+    {
+      "name": "mcu-workbench-architecture",
+      "source": ".",
+      "description": "THEM Architecture: embedded firmware architecture across App, Service, Platform, Impl, and Vendor.",
+      "version": "1.0.0",
+      "author": {
+        "name": "TNSH"
+      },
+      "repository": "https://github.com/shuai-yemao/them-architecture",
+      "license": "MIT",
+      "category": "Developer Tools"
+    }
+  ]
+}

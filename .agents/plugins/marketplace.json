@@ -1,0 +1,20 @@
+{
+  "name": "them-architecture",
+  "interface": {
+    "displayName": "THEM Architecture"
+  },
+  "plugins": [
+    {
+      "name": "mcu-workbench-architecture",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/shuai-yemao/them-architecture"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

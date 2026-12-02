@@ -2,21 +2,30 @@
 
 const fs = require('fs');
 const path = require('path');
-const { pluginSkills } = require('../../../skills/catalog');
 const { validateManifests } = require('./validate-manifests');
 
 const PLUGIN_ROOT = path.resolve(__dirname, '..');
-const EXPECTED_SKILL_COUNT = 42;
+const SKILL_MAP = JSON.parse(fs.readFileSync(path.join(PLUGIN_ROOT, 'skill-map.json'), 'utf8'));
 
 function validateArchitecturePlugin() {
   const errors = [...validateManifests().errors];
-  const skills = pluginSkills('mcu-workbench-architecture');
-  if (skills.length !== EXPECTED_SKILL_COUNT) {
-    errors.push(`expected ${EXPECTED_SKILL_COUNT} registered Skills, found ${skills.length}`);
-  }
+  const skills = Array.isArray(SKILL_MAP.skills) ? SKILL_MAP.skills : [];
+  if (SKILL_MAP.plugin !== 'mcu-workbench-architecture') errors.push('skill-map.json: plugin ID mismatch');
+  if (skills.length !== 42) errors.push(`expected 42 registered Skills, found ${skills.length}`);
+  const ids = new Set();
   for (const skill of skills) {
-    const skillFile = path.join(PLUGIN_ROOT, 'skills', skill.id, 'SKILL.md');
-    if (!fs.existsSync(skillFile)) errors.push(`missing plugin Skill: ${skill.id}`);
+    if (!skill || typeof skill.id !== 'string' || ids.has(skill.id)) {
+      errors.push(`invalid or duplicate Skill entry: ${skill && skill.id}`);
+      continue;
+    }
+    ids.add(skill.id);
+    const skillPath = path.resolve(PLUGIN_ROOT, skill.path || '');
+    const relative = path.relative(PLUGIN_ROOT, skillPath);
+    if (relative.startsWith('..') || path.isAbsolute(relative)) {
+      errors.push(`Skill path escapes the plugin: ${skill.path}`);
+      continue;
+    }
+    if (!fs.existsSync(path.join(skillPath, 'SKILL.md'))) errors.push(`missing plugin Skill: ${skill.id}`);
   }
   return { valid: errors.length === 0, skillCount: skills.length, errors };
 }
@@ -26,7 +35,7 @@ if (require.main === module) {
   if (!result.valid) {
     console.error(result.errors.join('\n'));
     process.exitCode = 1;
-  } else console.log(`Architecture plugin validation passed: ${result.skillCount} Skills`);
+  } else console.log(`THEM Architecture validation passed: ${result.skillCount} Skills`);
 }
 
 module.exports = { validateArchitecturePlugin };

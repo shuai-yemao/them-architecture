@@ -5,7 +5,6 @@
   "skills": "./skills/",
   "hosts": ["codex", "cursor"],
   "compatibility": {
-    "aggregatePlugin": "mcu-workbench",
     "lifecycle": "explicit",
     "hotUnload": false
   }
