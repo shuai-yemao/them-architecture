@@ -52,7 +52,7 @@ Node.js 18 或更高版本用于运行验证脚本；Jest 作为开发依赖。
 - 从冻结源提交 `98cbc31ce23fafe41393599cd817d0e37d325d19` 提取插件 Git 历史，保留原有两个插件提交。
 - 建立独立仓库 `shuai-yemao/them-architecture`，保留插件内部 ID 和 Skill ID。
 - 增加本地 README、MIT 许可证、manifest/Skill map/链接校验和测试入口。
-- 将 Codex 与 Cursor 展示名改为 THEM Architecture；移除依赖根仓库 catalog 和 projection 的脚本。
+- Codex 单插件 marketplace 注册使用 `THEM Architecture` 显示名；Cursor 插件协议要求 `name` 使用小写 kebab-case ID，因此保留 `mcu-workbench-architecture`，并在 README 与单插件 marketplace 描述中标注 THEM Architecture。移除依赖根仓库 catalog 和 projection 的脚本。
 
 ## 许可
 
