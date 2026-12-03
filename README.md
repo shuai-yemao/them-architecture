@@ -2,7 +2,7 @@
 
 THEM 是 **TNSH's Embedded** 的缩写。THEM Architecture 为嵌入式固件项目提供 App、Service、Platform、Impl 与 Vendor 分层设计和实现 Skills。
 
-此仓库从 MCU Workbench 的 `mcu-workbench-architecture` 插件拆分，保留原 plugin ID 与 42 个 Skill ID。共享参考文件作为本地快照随仓库维护；`references/shared-sources.json` 记录快照路径和 SHA-256。插件校验和测试只读取此仓库，不依赖原仓库或其他插件。
+此仓库从 MCU Workbench 的 `mcu-workbench-architecture` 插件拆分，保留原 plugin ID 与 35 个 Skill ID。共享参考文件作为本地快照随仓库维护；`references/shared-sources.json` 记录快照路径和 SHA-256。插件校验和测试只读取此仓库，不依赖原仓库或其他插件。
 
 ## 使用
 
@@ -39,7 +39,7 @@ Node.js 18 或更高版本用于运行验证脚本；Jest 作为开发依赖。
 
 ## 功能
 
-- 42 个嵌入式软件架构 Skills，覆盖应用架构、Service、Platform、Impl、Vendor、芯片资料与外设方案。
+- 35 个嵌入式软件架构 Skills，覆盖应用架构、Service、Platform、Impl、Vendor、芯片资料与外设方案。
 - Codex 与 Cursor manifest 及插件 descriptor 校验。
 - 本地 Skill map 校验，拒绝重复 Skill ID、缺失 Skill 文件和越界路径。
 - Markdown 本地链接闭包验证与共享参考快照 hash 校验。

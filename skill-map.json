@@ -127,40 +127,12 @@
       "path": "skills/vendor_algorithm"
     },
     {
-      "id": "chip-driver-manual",
-      "path": "skills/chip-driver-manual"
-    },
-    {
-      "id": "chip-resource-finder",
-      "path": "skills/chip-resource-finder"
-    },
-    {
-      "id": "embedded-architecture-planner",
-      "path": "skills/embedded-architecture-planner"
-    },
-    {
-      "id": "embedded-coding-standard",
-      "path": "skills/embedded-coding-standard"
-    },
-    {
-      "id": "embedded-minimal-project-builder",
-      "path": "skills/embedded-minimal-project-builder"
-    },
-    {
-      "id": "embedded-prd-to-logic",
-      "path": "skills/embedded-prd-to-logic"
-    },
-    {
       "id": "prd-to-hardware-solution",
       "path": "skills/prd-to-hardware-solution"
     },
     {
       "id": "schematic-pinmap-analyzer",
       "path": "skills/schematic-pinmap-analyzer"
-    },
-    {
-      "id": "embedded-project-scaffold",
-      "path": "skills/embedded-project-scaffold"
     },
     {
       "id": "parsed-chip-datasheet",

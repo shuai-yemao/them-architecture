@@ -14,6 +14,7 @@ describe('THEM Architecture standalone package contract', () => {
     expect(descriptor.id).toBe('mcu-workbench-architecture');
     expect(metadata.name).toBe(descriptor.id);
     expect(metadata.version).toBe(descriptor.version);
-    expect(validateArchitecturePlugin()).toMatchObject({ valid: true, skillCount: 42, errors: [] });
+    expect(validateArchitecturePlugin()).toMatchObject({ valid: true, skillCount: 35, errors: [] });
   });
 });
+
