@@ -127,18 +127,6 @@
       "path": "skills/vendor_algorithm"
     },
     {
-      "id": "prd-to-hardware-solution",
-      "path": "skills/prd-to-hardware-solution"
-    },
-    {
-      "id": "schematic-pinmap-analyzer",
-      "path": "skills/schematic-pinmap-analyzer"
-    },
-    {
-      "id": "parsed-chip-datasheet",
-      "path": "skills/parsed-chip-datasheet"
-    },
-    {
       "id": "vendor-minimal-firmware",
       "path": "skills/vendor-minimal-firmware"
     }
