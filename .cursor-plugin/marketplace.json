@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "mcu-workbench-architecture",
+      "name": "them-architecture",
       "source": ".",
       "description": "THEM Architecture: embedded firmware architecture across App, Service, Platform, Impl, and Vendor.",
       "version": "1.0.0",

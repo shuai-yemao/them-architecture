@@ -10,7 +10,7 @@ const SKILL_MAP = JSON.parse(fs.readFileSync(path.join(PLUGIN_ROOT, 'skill-map.j
 function validateArchitecturePlugin() {
   const errors = [...validateManifests().errors];
   const skills = Array.isArray(SKILL_MAP.skills) ? SKILL_MAP.skills : [];
-  if (SKILL_MAP.plugin !== 'mcu-workbench-architecture') errors.push('skill-map.json: plugin ID mismatch');
+  if (SKILL_MAP.plugin !== 'them-architecture') errors.push('skill-map.json: plugin ID mismatch');
   if (skills.length !== 32) errors.push(`expected 32 registered Skills, found ${skills.length}`);
   const ids = new Set();
   for (const skill of skills) {

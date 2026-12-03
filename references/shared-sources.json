@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "plugin": "mcu-workbench-architecture",
+  "plugin": "them-architecture",
   "closureFileCount": 88,
   "files": [
     {

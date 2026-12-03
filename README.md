@@ -2,7 +2,7 @@
 
 THEM 是 **TNSH's Embedded** 的缩写。THEM Architecture 为嵌入式固件项目提供 App、Service、Platform、Impl 与 Vendor 分层设计和实现 Skills。
 
-此仓库从 MCU Workbench 的 `mcu-workbench-architecture` 插件拆分，保留原 plugin ID 与 32 个 Skill ID。共享参考文件作为本地快照随仓库维护；`references/shared-sources.json` 记录快照路径和 SHA-256。插件校验和测试只读取此仓库，不依赖原仓库或其他插件。
+此仓库从 MCU Workbench 的 `them-architecture` 插件拆分，保留原 plugin ID 与 32 个 Skill ID。共享参考文件作为本地快照随仓库维护；`references/shared-sources.json` 记录快照路径和 SHA-256。插件校验和测试只读取此仓库，不依赖原仓库或其他插件。
 
 ## 使用
 
@@ -14,7 +14,7 @@ THEM 是 **TNSH's Embedded** 的缩写。THEM Architecture 为嵌入式固件项
 codex plugin marketplace add shuai-yemao/them-architecture
 ```
 
-随后在 Codex 的 Plugins 页面安装 `mcu-workbench-architecture`。此仓库中的 `.agents/plugins/marketplace.json` 只注册本插件。
+随后在 Codex 的 Plugins 页面安装 `them-architecture`。此仓库中的 `.agents/plugins/marketplace.json` 只注册本插件。
 
 ### Cursor 本地插件
 

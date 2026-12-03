@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "mcu-workbench-architecture",
+      "name": "them-architecture",
       "source": {
         "source": "url",
         "url": "https://github.com/shuai-yemao/them-architecture"

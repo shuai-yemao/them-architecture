@@ -18,7 +18,7 @@ const expectedIds = [
 describe('THEM Architecture local Skill map', () => {
   test('registers the expected 32 unique Skill IDs and local paths', () => {
     const map = JSON.parse(fs.readFileSync(path.join(ROOT, 'skill-map.json'), 'utf8'));
-    expect(map.plugin).toBe('mcu-workbench-architecture');
+    expect(map.plugin).toBe('them-architecture');
     expect(map.skills.map(({ id }) => id).sort()).toEqual([...expectedIds].sort());
     expect(map.skills.every(({ id, path: skillPath }) => skillPath === `skills/${id}`)).toBe(true);
   });

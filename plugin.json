@@ -1,5 +1,5 @@
 {
-  "id": "mcu-workbench-architecture",
+  "id": "them-architecture",
   "version": "1.0.0",
   "description": "MCU Workbench 嵌入式软件架构插件。",
   "skills": "./skills/",

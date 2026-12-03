@@ -11,7 +11,7 @@ describe('THEM Architecture standalone package contract', () => {
     const descriptor = require(path.join(ROOT, 'descriptor.json'));
     const metadata = require(path.join(ROOT, 'package.json'));
     expect(validateDescriptor(descriptor).valid).toBe(true);
-    expect(descriptor.id).toBe('mcu-workbench-architecture');
+    expect(descriptor.id).toBe('them-architecture');
     expect(metadata.name).toBe(descriptor.id);
     expect(metadata.version).toBe(descriptor.version);
     expect(validateArchitecturePlugin()).toMatchObject({ valid: true, skillCount: 32, errors: [] });

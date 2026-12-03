@@ -10,7 +10,7 @@ describe('THEM Architecture standalone registration', () => {
     const map = JSON.parse(fs.readFileSync(path.join(ROOT, 'skill-map.json'), 'utf8'));
     expect(map.skills).toHaveLength(32);
     expect(map.skills.every((skill) => skill.path.startsWith('skills/'))).toBe(true);
-    expect(JSON.stringify(map)).not.toMatch(/skills\/catalog|plugins\/mcu-workbench-architecture/);
+    expect(JSON.stringify(map)).not.toMatch(/skills\/catalog|plugins\/them-architecture/);
   });
 
   test('validates the standalone plugin without generating root projections', () => {
