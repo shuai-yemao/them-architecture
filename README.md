@@ -61,3 +61,9 @@ Node.js 18 或更高版本用于运行验证脚本；Jest 作为开发依赖。
 ## 硬件 Skills 迁移
 
 `prd-to-hardware-solution`、`schematic-pinmap-analyzer`、`parsed-chip-datasheet` 已迁入 THEM Hardware 插件，Skill ID 保持原样。
+
+## Core Skill commands
+
+Cursor commands: `/use-arch-app-architecture`, `/use-arch-vendor-minimal-firmware`.
+
+In Codex, explicitly invoke the canonical Skills with `$app-architecture` or `$vendor-minimal-firmware`, followed by your request.
