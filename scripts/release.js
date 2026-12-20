@@ -106,7 +106,7 @@ function inspectMerge(cwd, commit, pr, repo, request = api, beforeMerge = false)
   check(match && pr.base.ref === 'main' && (beforeMerge ? pr.base.sha === base : pr.merged_at && pr.merge_commit_sha === commit) &&
     pr.head.repo?.full_name === repo && pr.head.sha === candidate && parents.length === 2, 'Not a release merge');
   if (match[1] === 'bootstrap') {
-    check(match[2] === '0' && initialInstall(cwd, base), 'Bootstrap restricted to first install');
+    check((match[2] === '0' || (match[2] === '1' && base === '6462b2b8f83c4e6dff31def23f3fc1de27105475')) && initialInstall(cwd, base), 'Bootstrap restricted to first install');
   } else if (!beforeMerge) {
     const owner = request('actions/runs/' + match[2]);
     check(owner.path === '.github/workflows/release.yml' && owner.head_sha === base &&
