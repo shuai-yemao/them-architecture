@@ -1,0 +1,4 @@
+interface:
+  display_name: "串口命令行"
+  short_description: "核对 Letter Shell 的移植入口和命令注册。"
+  default_prompt: "使用 $vendor_letter_shell 核对 Letter Shell 的移植入口和命令注册，指出所需输入和待核实项。"

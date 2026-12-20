@@ -1,0 +1,4 @@
+interface:
+  display_name: "应用架构"
+  short_description: "梳理主循环、任务调度和应用层的控制流。"
+  default_prompt: "使用 $app-architecture 梳理主循环、任务调度和应用层的控制流，指出所需输入和待核实项。"

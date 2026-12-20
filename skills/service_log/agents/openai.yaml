@@ -1,0 +1,4 @@
+interface:
+  display_name: "日志服务"
+  short_description: "规划日志分级、缓存、输出与丢弃策略。"
+  default_prompt: "使用 $service_log 规划日志分级、缓存、输出与丢弃策略，指出所需输入和待核实项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "看门狗服务"
+  short_description: "核对任务健康状态与喂狗条件。"
+  default_prompt: "使用 $service_watchdog 核对任务健康状态与喂狗条件，指出所需输入和待核实项。"

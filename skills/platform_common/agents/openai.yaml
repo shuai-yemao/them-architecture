@@ -1,0 +1,4 @@
+interface:
+  display_name: "平台公共对象"
+  short_description: "统一对象句柄、生命周期和错误返回约定。"
+  default_prompt: "使用 $platform_common 统一对象句柄、生命周期和错误返回约定，指出所需输入和待核实项。"

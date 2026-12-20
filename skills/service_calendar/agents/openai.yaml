@@ -1,0 +1,4 @@
+interface:
+  display_name: "日历服务"
+  short_description: "检查时间读取、校准与日期切换逻辑。"
+  default_prompt: "使用 $service_calendar 检查时间读取、校准与日期切换逻辑，指出所需输入和待核实项。"

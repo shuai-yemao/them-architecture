@@ -1,0 +1,4 @@
+interface:
+  display_name: "中间件接口"
+  short_description: "定义上层可用的中间件能力与平台边界。"
+  default_prompt: "使用 $platform_middleware 定义上层可用的中间件能力与平台边界，指出所需输入和待核实项。"

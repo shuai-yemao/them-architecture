@@ -1,0 +1,4 @@
+interface:
+  display_name: "电源服务"
+  short_description: "梳理休眠、唤醒与外设供电时序。"
+  default_prompt: "使用 $service_power 梳理休眠、唤醒与外设供电时序，指出所需输入和待核实项。"

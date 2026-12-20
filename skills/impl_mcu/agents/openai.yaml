@@ -1,0 +1,4 @@
+interface:
+  display_name: "MCU 驱动适配"
+  short_description: "核对 MCU 接口与芯片 SDK 的外设实现。"
+  default_prompt: "使用 $impl_mcu 核对 MCU 接口与芯片 SDK 的外设实现，指出所需输入和待核实项。"

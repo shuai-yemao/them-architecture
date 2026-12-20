@@ -1,5 +1,9 @@
 # 更新记录
 
+## 1.2.0 · 2026-12-20
+
+- eebeaf7b feat(codex): add THEM architecture branding, Chinese prompts and skill guides
+
 ## 1.1.1 · 2026-12-20
 
 - ca746da4 fix(devops): verify the exact bot PR check and dispatch publication after main CI

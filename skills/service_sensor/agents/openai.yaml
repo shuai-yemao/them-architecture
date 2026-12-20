@@ -1,0 +1,4 @@
+interface:
+  display_name: "传感器服务"
+  short_description: "检查采样周期、数据换算与异常上报。"
+  default_prompt: "使用 $service_sensor 检查采样周期、数据换算与异常上报，指出所需输入和待核实项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "中间件移植"
+  short_description: "检查平台接口实现与第三方组件移植层。"
+  default_prompt: "使用 $impl_middleware 检查平台接口实现与第三方组件移植层，指出所需输入和待核实项。"

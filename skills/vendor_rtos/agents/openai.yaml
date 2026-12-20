@@ -1,0 +1,4 @@
+interface:
+  display_name: "实时系统接入"
+  short_description: "核对内核裁剪、移植层和时钟配置。"
+  default_prompt: "使用 $vendor_rtos 核对内核裁剪、移植层和时钟配置，指出所需输入和待核实项。"

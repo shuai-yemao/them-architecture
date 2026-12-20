@@ -1,0 +1,4 @@
+interface:
+  display_name: "背光服务"
+  short_description: "整理亮度变化、超时和恢复的控制逻辑。"
+  default_prompt: "使用 $service_backlight 整理亮度变化、超时和恢复的控制逻辑，指出所需输入和待核实项。"
