@@ -1,5 +1,7 @@
 # THEM Architecture
 
+**当前版本 1.0.0** · [自动发布与恢复](docs/release.md)
+
 THEM 是 **TNSH's Embedded** 的缩写。THEM Architecture 为嵌入式固件项目提供 App、Service、Platform、Impl 与 Vendor 分层设计和实现 Skills。
 
 此仓库从 MCU Workbench 的 `them-architecture` 插件拆分，保留原 plugin ID 与 32 个 Skill ID。共享参考文件作为本地快照随仓库维护；`references/shared-sources.json` 记录快照路径和 SHA-256。插件校验和测试只读取此仓库，不依赖原仓库或其他插件。
