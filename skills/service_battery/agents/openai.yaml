@@ -1,0 +1,4 @@
+interface:
+  display_name: "电池服务"
+  short_description: "检查电量采集、状态更新和异常处理。"
+  default_prompt: "使用 $service_battery 检查电量采集、状态更新和异常处理，指出所需输入和待核实项。"

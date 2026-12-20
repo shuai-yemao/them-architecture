@@ -1,0 +1,4 @@
+interface:
+  display_name: "算法库接入"
+  short_description: "梳理算法依赖、输入输出和移植约束。"
+  default_prompt: "使用 $vendor_algorithm 梳理算法依赖、输入输出和移植约束，指出所需输入和待核实项。"

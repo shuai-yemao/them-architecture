@@ -1,6 +1,39 @@
 {
   "name": "them-architecture",
-  "version": "1.1.1",
-  "description": "MCU Workbench 嵌入式软件架构 Skills。",
-  "skills": "./skills/"
+  "version": "1.2.0",
+  "description": "THEM Architecture 从现有固件梳理分层边界，定位跨层依赖。",
+  "author": {
+    "name": "TNSH"
+  },
+  "homepage": "https://github.com/shuai-yemao/them-architecture#readme",
+  "repository": "https://github.com/shuai-yemao/them-architecture",
+  "license": "MIT",
+  "keywords": [
+    "THEM",
+    "architecture",
+    "embedded",
+    "固件架构",
+    "分层设计",
+    "接口审查"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "THEM Architecture",
+    "developerName": "TNSH",
+    "websiteURL": "https://github.com/shuai-yemao/them-architecture",
+    "category": "Developer Tools",
+    "screenshots": [
+      "./assets/previews/architecture.png"
+    ],
+    "shortDescription": "从现有固件梳理分层边界，定位跨层依赖。",
+    "longDescription": "沿着一次外设调用，追踪应用、服务、平台接口和板级适配之间的数据流。结合工程目录、头文件和实际调用点，找出上层直接依赖 HAL 的位置，给出可分步验证的调整建议。",
+    "defaultPrompt": [
+      "追踪温度采样从应用到驱动的调用路径，标出跨层依赖，先不改代码。",
+      "审查平台接口是否暴露了芯片或 RTOS 类型，列出文件和替代接口。",
+      "对照板级初始化顺序和传感器服务，检查资源绑定与错误返回。"
+    ],
+    "brandColor": "#0D9488",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  }
 }

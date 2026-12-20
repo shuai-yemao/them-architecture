@@ -1,0 +1,4 @@
+interface:
+  display_name: "系统服务"
+  short_description: "梳理系统启动、运行与退出阶段的职责。"
+  default_prompt: "使用 $service_system 梳理系统启动、运行与退出阶段的职责，指出所需输入和待核实项。"

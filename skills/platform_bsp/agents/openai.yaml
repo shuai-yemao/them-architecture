@@ -1,0 +1,4 @@
+interface:
+  display_name: "板级设备接口"
+  short_description: "定义板载设备的抽象接口和调用约束。"
+  default_prompt: "使用 $platform_bsp 定义板载设备的抽象接口和调用约束，指出所需输入和待核实项。"

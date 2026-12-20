@@ -1,0 +1,4 @@
+interface:
+  display_name: "芯片 SDK 接入"
+  short_description: "核对厂商启动文件、外设库与工程配置。"
+  default_prompt: "使用 $vendor_mcu 核对厂商启动文件、外设库与工程配置，指出所需输入和待核实项。"

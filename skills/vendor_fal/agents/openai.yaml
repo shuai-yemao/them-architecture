@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flash 抽象层"
+  short_description: "核对 Flash 设备、擦写粒度与分区表。"
+  default_prompt: "使用 $vendor_fal 核对 Flash 设备、擦写粒度与分区表，指出所需输入和待核实项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "升级服务"
+  short_description: "审查升级状态机、失败处理与回滚条件。"
+  default_prompt: "使用 $service_ota 审查升级状态机、失败处理与回滚条件，指出所需输入和待核实项。"

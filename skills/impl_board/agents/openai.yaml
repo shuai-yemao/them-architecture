@@ -1,0 +1,4 @@
+interface:
+  display_name: "板级资源绑定"
+  short_description: "检查外设实例、板级句柄及初始化顺序。"
+  default_prompt: "使用 $impl_board 检查外设实例、板级句柄及初始化顺序，指出所需输入和待核实项。"
