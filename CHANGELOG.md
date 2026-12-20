@@ -1,0 +1,10 @@
+# 更新记录
+
+## 1.1.0 · 2026-12-20
+
+- 36917d9e feat(devops): automate protected releases with short-lived Actions credentials
+- 47783676 feat: add core skill commands
+- b52f8e17 fix: load plugin from develop marketplace
+- 5768fa4a chore: rename plugin identifier to THEM
+- 2da12579 refactor: transfer hardware analysis skills
+- 502a1749 chore: update develop worktree

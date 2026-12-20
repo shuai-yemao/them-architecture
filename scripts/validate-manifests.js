@@ -5,7 +5,7 @@ const path = require('path');
 const { validateDescriptor } = require('../lib/contracts');
 
 const PLUGIN_ROOT = path.resolve(__dirname, '..');
-const PLUGIN_ID = 'mcu-workbench-architecture';
+const PLUGIN_ID = 'them-architecture';
 const HOST_MANIFESTS = ['.codex-plugin/plugin.json', '.cursor-plugin/plugin.json'];
 
 function readJson(relativePath, errors) {
