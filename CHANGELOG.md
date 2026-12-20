@@ -1,5 +1,9 @@
 # 更新记录
 
+## 1.1.1 · 2026-12-20
+
+- ca746da4 fix(devops): verify the exact bot PR check and dispatch publication after main CI
+
 ## 1.1.0 · 2026-12-20
 
 - 50f332f0 fix(ci): make bundled reference hashes reproducible across platforms

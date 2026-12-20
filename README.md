@@ -1,6 +1,6 @@
 # THEM Architecture
 
-**当前版本 1.1.0** · [自动发布与恢复](docs/release.md)
+**当前版本 1.1.1** · [自动发布与恢复](docs/release.md)
 
 THEM 是 **TNSH's Embedded** 的缩写。THEM Architecture 为嵌入式固件项目提供 App、Service、Platform、Impl 与 Vendor 分层设计和实现 Skills。
 
