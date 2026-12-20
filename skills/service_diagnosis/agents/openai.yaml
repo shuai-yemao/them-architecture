@@ -1,0 +1,4 @@
+interface:
+  display_name: "诊断服务"
+  short_description: "梳理故障检测、记录、恢复和通知条件。"
+  default_prompt: "使用 $service_diagnosis 梳理故障检测、记录、恢复和通知条件，指出所需输入和待核实项。"

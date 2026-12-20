@@ -1,0 +1,4 @@
+interface:
+  display_name: "FatFs 文件系统"
+  short_description: "检查块设备接口、挂载流程和文件系统配置。"
+  default_prompt: "使用 $vendor_fatfs 检查块设备接口、挂载流程和文件系统配置，指出所需输入和待核实项。"

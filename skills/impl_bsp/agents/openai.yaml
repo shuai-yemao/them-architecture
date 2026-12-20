@@ -1,0 +1,4 @@
+interface:
+  display_name: "器件驱动适配"
+  short_description: "设计同类器件的驱动实例和句柄绑定。"
+  default_prompt: "使用 $impl_bsp 设计同类器件的驱动实例和句柄绑定，指出所需输入和待核实项。"

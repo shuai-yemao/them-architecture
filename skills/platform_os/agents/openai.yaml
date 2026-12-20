@@ -1,0 +1,4 @@
+interface:
+  display_name: "操作系统接口"
+  short_description: "设计线程、消息队列与同步原语的公共契约。"
+  default_prompt: "使用 $platform_os 设计线程、消息队列与同步原语的公共契约，指出所需输入和待核实项。"

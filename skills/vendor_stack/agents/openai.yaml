@@ -1,0 +1,4 @@
+interface:
+  display_name: "通信协议栈"
+  short_description: "梳理协议栈移植依赖和收发入口。"
+  default_prompt: "使用 $vendor_stack 梳理协议栈移植依赖和收发入口，指出所需输入和待核实项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MCU 平台接口"
+  short_description: "检查外设资源接口，找出泄漏到上层的 HAL 类型。"
+  default_prompt: "使用 $platform_mcu 检查外设资源接口，找出泄漏到上层的 HAL 类型，指出所需输入和待核实项。"
