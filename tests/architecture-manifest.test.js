@@ -9,7 +9,7 @@ describe('THEM Architecture host manifests', () => {
   test('keeps internal plugin identity and version aligned while exposing the short display name', () => {
     const descriptor = JSON.parse(fs.readFileSync(path.join(ROOT, 'descriptor.json'), 'utf8'));
     const metadata = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
-    expect(descriptor.id).toBe('mcu-workbench-architecture');
+    expect(descriptor.id).toBe('them-architecture');
     expect(metadata.name).toBe(descriptor.id);
     expect(metadata.version).toBe(descriptor.version);
     for (const relative of ['.codex-plugin/plugin.json', '.cursor-plugin/plugin.json']) {
@@ -29,13 +29,13 @@ describe('THEM Architecture host manifests', () => {
     const marketplace = require('../.agents/plugins/marketplace.json');
     expect(marketplace.interface.displayName).toBe('THEM Architecture');
     expect(marketplace.plugins).toHaveLength(1);
-    expect(marketplace.plugins[0].name).toBe('mcu-workbench-architecture');
+    expect(marketplace.plugins[0].name).toBe('them-architecture');
   });
 
   test('keeps Cursor registration single-plugin and branded while preserving its valid ID', () => {
     const marketplace = require('../.cursor-plugin/marketplace.json');
     expect(marketplace.plugins).toHaveLength(1);
-    expect(marketplace.plugins[0].name).toBe('mcu-workbench-architecture');
+    expect(marketplace.plugins[0].name).toBe('them-architecture');
     expect(marketplace.plugins[0].description).toMatch(/^THEM Architecture/);
     expect(require('../.cursor-plugin/plugin.json').name).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
   });
