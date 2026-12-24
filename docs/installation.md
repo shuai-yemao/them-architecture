@@ -12,6 +12,6 @@ codex plugin marketplace add shuai-yemao/them-architecture --ref main
 
 ## 更新
 
-进入插件管理的「市场」页，在 THEM Architecture 所在行点击「升级」。回到已安装插件，核对版本、中文简介与 32 个注册入口。新会话仍为旧版时按[排障步骤](troubleshooting.md)检查。
+进入插件管理的「市场」页，在 THEM Architecture 所在行点击「升级」。回到已安装插件，核对版本、中文简介与 34 个注册入口。新会话仍为旧版时按[排障步骤](troubleshooting.md)检查。
 
 需要目标工程与头文件。只有实际构建验证才需要匹配的编译器和 SDK。

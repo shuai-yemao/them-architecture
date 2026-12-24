@@ -14,7 +14,7 @@ describe('THEM Architecture standalone package contract', () => {
     expect(descriptor.id).toBe('them-architecture');
     expect(metadata.name).toBe(descriptor.id);
     expect(metadata.version).toBe(descriptor.version);
-    expect(validateArchitecturePlugin()).toMatchObject({ valid: true, skillCount: 32, errors: [] });
+    expect(validateArchitecturePlugin()).toMatchObject({ valid: true, skillCount: 34, errors: [] });
   });
 });
 
