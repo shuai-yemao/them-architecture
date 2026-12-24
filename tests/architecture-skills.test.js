@@ -12,11 +12,12 @@ const expectedIds = [
   'vendor_mcu', 'vendor_rtos', 'vendor_lvgl', 'vendor_stack', 'vendor_fatfs', 'vendor_fal',
   'vendor_flashdb', 'vendor_letter_shell', 'vendor_algorithm',
 
-  'vendor-minimal-firmware'
+  'vendor-minimal-firmware',
+  'embedded-architecture-planner', 'embedded-project-scaffold'
 ];
 
 describe('THEM Architecture local Skill map', () => {
-  test('registers the expected 32 unique Skill IDs and local paths', () => {
+  test('registers the expected 34 unique Skill IDs and local paths', () => {
     const map = JSON.parse(fs.readFileSync(path.join(ROOT, 'skill-map.json'), 'utf8'));
     expect(map.plugin).toBe('them-architecture');
     expect(map.skills.map(({ id }) => id).sort()).toEqual([...expectedIds].sort());

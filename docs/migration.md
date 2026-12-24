@@ -1,6 +1,6 @@
 # THEM Architecture 迁移与回退
 
-历史基线 [6462b2b](https://github.com/shuai-yemao/them-architecture/tree/6462b2b) 为 `mcu-workbench-architecture@them-architecture`，正式身份为 `them-architecture@them-architecture`。原有 42 个入口，现有 32 个。下表给出每个旧入口的去向，拆分后的推荐起点只覆盖相应任务。
+历史基线 [6462b2b](https://github.com/shuai-yemao/them-architecture/tree/6462b2b) 为 `mcu-workbench-architecture@them-architecture`，正式身份为 `them-architecture@them-architecture`。原有 42 个入口，现有 34 个。下表给出每个旧入口的去向，拆分后的推荐起点只覆盖相应任务。
 
 1. 记录来源 URL、分支、安装版本、启用状态和自定义改动。保留可恢复的旧版本副本或提交。已使用正式来源可直接升级。
 2. 同名市场若固定在 develop，先在独立环境验证 main。保留开发来源的用户可跳过切换。若客户端拒绝同名来源，先备份并确认其他插件不依赖它，再手动移除旧注册，按安装页重新添加。
@@ -11,11 +11,11 @@
 | `app-architecture` | 本插件保留 | `app-architecture` |
 | `chip-driver-manual` | [THEM Hardware](https://github.com/shuai-yemao/them-hardware) | `chip-driver-manual` |
 | `chip-resource-finder` | [THEM Hardware](https://github.com/shuai-yemao/them-hardware) | `chip-resource-finder` |
-| `embedded-architecture-planner` | [THEM Project Management](https://github.com/shuai-yemao/them-project-management) | `embedded-architecture-planner` |
+| `embedded-architecture-planner` | 本插件保留 | `embedded-architecture-planner` |
 | `embedded-coding-standard` | [THEM Project Management](https://github.com/shuai-yemao/them-project-management) | `embedded-coding-standard` |
 | `embedded-minimal-project-builder` | [THEM Project Management](https://github.com/shuai-yemao/them-project-management) | `embedded-minimal-project-builder` |
 | `embedded-prd-to-logic` | [THEM Project Management](https://github.com/shuai-yemao/them-project-management) | `embedded-prd-to-logic` |
-| `embedded-project-scaffold` | [THEM Project Management](https://github.com/shuai-yemao/them-project-management) | `embedded-project-scaffold` |
+| `embedded-project-scaffold` | 本插件保留 | `embedded-project-scaffold` |
 | `impl_board` | 本插件保留 | `impl_board` |
 | `impl_bsp` | 本插件保留 | `impl_bsp` |
 | `impl_mcu` | 本插件保留 | `impl_mcu` |

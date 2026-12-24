@@ -129,6 +129,14 @@
     {
       "id": "vendor-minimal-firmware",
       "path": "skills/vendor-minimal-firmware"
+    },
+    {
+      "id": "embedded-architecture-planner",
+      "path": "skills/embedded-architecture-planner"
+    },
+    {
+      "id": "embedded-project-scaffold",
+      "path": "skills/embedded-project-scaffold"
     }
   ]
 }
