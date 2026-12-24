@@ -1,6 +1,6 @@
 # THEM Architecture
 
-**当前版本 1.1.1** · [自动发布与恢复](docs/release.md)
+**当前版本 1.3.0** · [自动发布与恢复](docs/release.md)
 
 从现有固件梳理分层边界，定位跨层依赖。
 
