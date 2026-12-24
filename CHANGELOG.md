@@ -1,5 +1,9 @@
 # 更新记录
 
+## 1.3.0 · 2026-12-24
+
+- 4b5f295f feat(skills): take back the firmware scaffold and architecture planner
+
 ## 1.2.0 · 2026-12-20
 
 - eebeaf7b feat(codex): add THEM architecture branding, Chinese prompts and skill guides

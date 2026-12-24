@@ -1,6 +1,6 @@
 # THEM Architecture
 
-**当前版本 1.2.0** · [自动发布与恢复](docs/release.md)
+**当前版本 1.3.0** · [自动发布与恢复](docs/release.md)
 
 从现有固件梳理分层边界，定位跨层依赖。
 
@@ -24,7 +24,7 @@ codex plugin marketplace add shuai-yemao/them-architecture --ref main
 
 一张调用路径表，每行列出文件、调用方、被调用方和跨层问题。若只有头文件，应把运行时绑定标为未知。
 
-[查看 32 个技能及适用场景](docs/skills.md) · [更多示例](docs/getting-started.md)
+[查看 34 个技能及适用场景](docs/skills.md) · [更多示例](docs/getting-started.md)
 
 ## 依赖与协作
 
@@ -34,7 +34,7 @@ codex plugin marketplace add shuai-yemao/them-architecture --ref main
 |---|---|---|---|
 | 温度采样的分层审查 | 本插件可独立使用 | [app-architecture](skills/app-architecture/SKILL.md) | 需要目标工程与头文件。只有实际构建验证才需要匹配的编译器和 SDK。 |
 | 板级端口与封装 | [THEM Hardware](https://github.com/shuai-yemao/them-hardware#readme)（可选） | [schematic-pinmap-analyzer](https://github.com/shuai-yemao/them-hardware/blob/main/skills/schematic-pinmap-analyzer/SKILL.md) | 提供原理图和引脚表，缺少依据的绑定保持待确认 |
-| 项目级架构规划 | [THEM Project Management](https://github.com/shuai-yemao/them-project-management#readme)（可选） | [embedded-architecture-planner](https://github.com/shuai-yemao/them-project-management/blob/main/skills/embedded-architecture-planner/SKILL.md) | 手工提供资源预算和系统边界 |
+| 项目级架构规划 | 本插件可独立使用 | [embedded-architecture-planner](skills/embedded-architecture-planner/SKILL.md) | 手工提供资源预算和系统边界 |
 
 ## 更新与常见问题
 
@@ -44,7 +44,7 @@ codex plugin marketplace add shuai-yemao/them-architecture --ref main
 
 THEM 是 **TNSH's Embedded** 的缩写。THEM Architecture 为嵌入式固件项目提供 App、Service、Platform、Impl 与 Vendor 分层设计和实现 Skills。
 
-此仓库从 MCU Workbench 的 `them-architecture` 插件拆分，现有 32 个入口的旧版去向见迁移表。共享参考文件作为本地快照随仓库维护；`references/shared-sources.json` 记录快照路径和 SHA-256。插件校验和测试只读取此仓库，不依赖原仓库或其他插件。
+此仓库从 MCU Workbench 的 `them-architecture` 插件拆分，现有 34 个入口的旧版去向见迁移表。共享参考文件作为本地快照随仓库维护；`references/shared-sources.json` 记录快照路径和 SHA-256。插件校验和测试只读取此仓库，不依赖原仓库或其他插件。
 
 ## Cursor 本地插件
 
@@ -69,7 +69,7 @@ Node.js 18 或更高版本用于运行验证脚本；Jest 作为开发依赖。
 
 ## 功能
 
-- 32 个嵌入式软件架构 Skills，覆盖应用架构、Service、Platform、Impl、Vendor 与最小固件。
+- 34 个嵌入式软件架构 Skills，覆盖应用架构、Service、Platform、Impl、Vendor 与最小固件。
 - Codex 与 Cursor manifest 及插件 descriptor 校验。
 - 本地 Skill map 校验，拒绝重复 Skill ID、缺失 Skill 文件和越界路径。
 - Markdown 本地链接闭包验证与共享参考快照 hash 校验。
@@ -94,6 +94,6 @@ Node.js 18 或更高版本用于运行验证脚本；Jest 作为开发依赖。
 
 ## 常用命令
 
-Cursor commands: `/use-arch-app-architecture`, `/use-arch-vendor-minimal-firmware`.
+Cursor commands: `/use-arch-app-architecture`, `/use-arch-vendor-minimal-firmware`, `/use-arch-embedded-architecture-planner`, `/use-arch-embedded-project-scaffold`.
 
 In Codex, explicitly invoke the canonical Skills with `$app-architecture` or `$vendor-minimal-firmware`, followed by your request.
