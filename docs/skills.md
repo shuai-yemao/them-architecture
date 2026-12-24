@@ -1,6 +1,6 @@
 # THEM Architecture 技能清单
 
-共 32 个注册入口。点击名称可读到输入要求、操作边界和输出格式。优先从 [app-architecture](../skills/app-architecture/SKILL.md) 试用。
+共 34 个注册入口。点击名称可读到输入要求、操作边界和输出格式。优先从 [app-architecture](../skills/app-architecture/SKILL.md) 试用。
 
 | 名称 | ID | 适用场景 |
 |---|---|---|
@@ -36,5 +36,7 @@
 | [串口命令行](../skills/vendor_letter_shell/SKILL.md) | `vendor_letter_shell` | 核对 Letter Shell 的移植入口和命令注册。 |
 | [算法库接入](../skills/vendor_algorithm/SKILL.md) | `vendor_algorithm` | 梳理算法依赖、输入输出和移植约束。 |
 | [最小固件裁剪](../skills/vendor-minimal-firmware/SKILL.md) | `vendor-minimal-firmware` | 从芯片厂商示例中提取最小可构建工程。 |
+| [固件架构规划](../skills/embedded-architecture-planner/SKILL.md) | `embedded-architecture-planner` | 从需求和代码提取模块边界、资源预算和接口。 |
+| [嵌入式工程脚手架](../skills/embedded-project-scaffold/SKILL.md) | `embedded-project-scaffold` | 基于厂商手册和示例创建最小嵌入式工程。 |
 
 [快速上手](getting-started.md) · [旧入口对照](migration.md)
